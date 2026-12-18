@@ -51,12 +51,12 @@ public class BloodMagic implements IExtraLoader {
         if (recipe.entity instanceof EntityMinorDemonGrunt) {
             ItemStack lifeShardStack = new ItemStack(ModItems.baseItems, 1, 28);
             ItemStack soulShardStack = new ItemStack(ModItems.baseItems, 1, 29);
-            MobDrop drop = new MobDrop(lifeShardStack, MobDrop.DropType.Normal, 0, 0, null, true, false);
+            MobDrop drop = new MobDrop(lifeShardStack, MobDrop.DropType.Normal, 0, null, null, true, false);
             drop.variableChance = true;
             drop.chanceModifiers
                 .addAll(Arrays.asList(new IChanceModifier.NormalChance(30d), new MinorDemonGruntShards()));
             drops.add(drop);
-            MobDrop drop2 = new MobDrop(soulShardStack, MobDrop.DropType.Normal, 0, 0, null, true, false);
+            MobDrop drop2 = new MobDrop(soulShardStack, MobDrop.DropType.Normal, 0, null, null, true, false);
             drop2.variableChance = true;
             drop2.chanceModifiers
                 .addAll(Arrays.asList(new IChanceModifier.NormalChance(30d), new MinorDemonGruntShards()));
